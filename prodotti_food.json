@@ -1,0 +1,64 @@
+{
+  "prodotti": [
+    {
+      "id": "1",
+      "nome": "Pomodori San Marzano DOP",
+      "categoria": "Ortofrutta",
+      "prezzo": 3.50,
+      "unita": "kg",
+      "passo": 0.5,
+      "icona": "🍅",
+      "descrizione": "Pomodori freschi coltivati in Campania, ideali per sughi e conserve.",
+      "attributi": {
+        "Origine": "Campania, Italia",
+        "Coltivazione": "Biologica",
+        "Conservazione": "Luogo fresco"
+      }
+    },
+    {
+      "id": "2",
+      "nome": "Quarto Posteriore di Scottona",
+      "categoria": "Macelleria",
+      "prezzo": 480.00,
+      "unita": "pz",
+      "passo": 1,
+      "icona": "🥩",
+      "descrizione": "Taglio intero di bovino adulto frollato 21 giorni (~35 kg).",
+      "attributi": {
+        "Razza": "Piemontese",
+        "Frollatura": "21 giorni",
+        "Peso medio": "35 kg"
+      }
+    },
+    {
+      "id": "3",
+      "nome": "Zucchine Romanesche",
+      "categoria": "Ortofrutta",
+      "prezzo": 2.80,
+      "unita": "kg",
+      "passo": 0.5,
+      "icona": "🥒",
+      "descrizione": "Zucchine fresche con fiore, raccolte in giornata.",
+      "attributi": {
+        "Origine": "Lazio, Italia",
+        "Stagionalità": "Primavera/Estate",
+        "Calibro": "Medio"
+      }
+    },
+    {
+      "id": "4",
+      "nome": "Parmigiano Reggiano 36 Mesi",
+      "categoria": "Latticini",
+      "prezzo": 24.90,
+      "unita": "kg",
+      "passo": 0.25,
+      "icona": "🧀",
+      "descrizione": "Formaggio a pasta dura stagionato 36 mesi, ricco di cristalli di tirosina.",
+      "attributi": {
+        "Origine": "Emilia-Romagna, Italia",
+        "Stagionatura": "36 mesi",
+        "Latte": "Vaccino crudo"
+      }
+    }
+  ]
+}

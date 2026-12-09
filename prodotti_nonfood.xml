@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo>
+  <prodotto id="1">
+    <nome>Galaxy Ultra S26</nome>
+    <categoria>Smartphone</categoria>
+    <prezzo>1199.00</prezzo>
+    <unita>pz</unita>
+    <passo>1</passo>
+    <icona>📱</icona>
+    <descrizione>Smartphone top di gamma con pennino integrato e display AMOLED 120Hz.</descrizione>
+    <attributi>
+      <attributo nome="Display">6.8 pollici AMOLED</attributo>
+      <attributo nome="Memoria">512 GB / 12 GB RAM</attributo>
+      <attributo nome="Fotocamera">200 MP</attributo>
+    </attributi>
+  </prodotto>
+  <prodotto id="2">
+    <nome>Ducati Monster 937</nome>
+    <categoria>Motocicli</categoria>
+    <prezzo>12490.00</prezzo>
+    <unita>pz</unita>
+    <passo>1</passo>
+    <icona>🏍️</icona>
+    <descrizione>Moto naked sportiva bicilindrica leggera, agile e maneggevole.</descrizione>
+    <attributi>
+      <attributo nome="Cilindrata">937 cc</attributo>
+      <attributo nome="Potenza">111 CV</attributo>
+      <attributo nome="Peso">166 kg</attributo>
+    </attributi>
+  </prodotto>
+  <prodotto id="3">
+    <nome>Alfa Romeo Giulia Veloce</nome>
+    <categoria>Autoveicoli</categoria>
+    <prezzo>54500.00</prezzo>
+    <unita>pz</unita>
+    <passo>1</passo>
+    <icona>🚗</icona>
+    <descrizione>Berlina sportiva a trazione integrale Q4 con cambio automatico a 8 marce.</descrizione>
+    <attributi>
+      <attributo nome="Motore">2.0 Turbo Benzina</attributo>
+      <attributo nome="Potenza">280 CV</attributo>
+      <attributo nome="Cambio">Automatico 8 marce</attributo>
+    </attributi>
+  </prodotto>
+  <prodotto id="4">
+    <nome>MacBook Pro 16 M4</nome>
+    <categoria>Laptop</categoria>
+    <prezzo>2899.00</prezzo>
+    <unita>pz</unita>
+    <passo>1</passo>
+    <icona>💻</icona>
+    <descrizione>Computer portatile professionale per sviluppo software e grafica avanzata.</descrizione>
+    <attributi>
+      <attributo nome="Processore">Apple M4 Pro</attributo>
+      <attributo nome="RAM">32 GB</attributo>
+      <attributo nome="Archiviazione">1 TB SSD</attributo>
+    </attributi>
+  </prodotto>
+</catalogo>
